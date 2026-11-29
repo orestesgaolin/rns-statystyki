@@ -1,0 +1,58 @@
+{
+    "playlist": [
+        {
+            "id": 139750,
+            "date_play": "2026-11-29 01:48:27",
+            "artist": "Amber Run",
+            "title": "How To Be Human",
+            "img": "https://nowyswiat.online/playlists/6f3eb0859bd72ea6d652ebbeb4cfde67_139750rns_thumb_100x100.jpg?ts=1677344009"
+        },
+        {
+            "id": 150254,
+            "date_play": "2026-11-29 01:45:48",
+            "artist": "Graveyard",
+            "title": "Twice",
+            "img": "https://nowyswiat.online/playlists/e72f383c3d84dc439fb8e76d9c9379dd_150254rns_thumb_100x100.jpg?ts=1691421463"
+        },
+        {
+            "id": 128225,
+            "date_play": "2026-11-29 01:43:08",
+            "artist": "Dom, Natalia Przybysz",
+            "title": "Dom",
+            "img": "https://nowyswiat.online/playlists/36d147a6e3545ef2aefae4e078968383_128225rns_thumb_100x100.jpg?ts=1664361396"
+        },
+        {
+            "id": 120375,
+            "date_play": "2026-11-29 01:39:28",
+            "artist": "Jorja Smith",
+            "title": "Teenage Fantasy",
+            "img": "https://nowyswiat.online/playlists/7d5fdaf79ccbe1b37b0efdd5186d37ff_120375rns_thumb_100x100.jpg?ts=1655267503"
+        },
+        {
+            "id": 238627,
+            "date_play": "2026-11-29 01:36:19",
+            "artist": "Mop",
+            "title": "wyjdę na ludzi",
+            "img": ""
+        },
+        {
+            "id": 240112,
+            "date_play": "2026-11-29 00:07:18",
+            "artist": "Know Material",
+            "title": "Jazz po polsku: koncert",
+            "img": "https://nowyswiat.online/playlists/f1b377ec85147415e2acffd2ccc3287e_240112rns_thumb_100x100.jpg?ts=1795907240"
+        },
+        {
+            "id": 91795,
+            "date_play": "2026-11-29 00:02:03",
+            "artist": "alt-J",
+            "title": "Taro",
+            "img": "https://nowyswiat.online/playlists/a9751cc40ba66d94cece589956b2a48d_91795rns_thumb_100x100.jpg?ts=1657397978"
+        }
+    ],
+    "current_page": 1,
+    "last_page": 1,
+    "perpage": 300,
+    "total_elements": 7,
+    "status": "OK"
+}

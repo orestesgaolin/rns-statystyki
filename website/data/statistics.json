@@ -1,11 +1,11 @@
 {
   "metadata": {
     "min_date": "2020-07-10 00:02:00",
-    "max_date": "2026-11-22 01:48:07",
-    "total_plays": 527972,
-    "total_songs": 171361,
+    "max_date": "2026-11-29 01:48:27",
+    "total_plays": 529713,
+    "total_songs": 171829,
     "songs_with_metadata": 138341,
-    "metadata_coverage_percent": 80.73,
+    "metadata_coverage_percent": 80.51,
     "languages": {
       "en-US": 41593,
       "en-GB": 20996,
@@ -48,19 +48,19 @@
   "top_artists": [
     {
       "artist": "The Rolling Stones",
-      "play_count": 1907
+      "play_count": 1914
     },
     {
       "artist": "The Beatles",
-      "play_count": 1419
+      "play_count": 1422
     },
     {
       "artist": "David Bowie",
-      "play_count": 1386
+      "play_count": 1387
     },
     {
       "artist": "U2",
-      "play_count": 1179
+      "play_count": 1186
     },
     {
       "artist": "The Black Keys",
@@ -68,27 +68,27 @@
     },
     {
       "artist": "Fisz Emade Tworzywo",
-      "play_count": 1149
+      "play_count": 1152
     },
     {
       "artist": "The Cure",
-      "play_count": 1062
+      "play_count": 1065
     },
     {
       "artist": "Depeche Mode",
-      "play_count": 1037
+      "play_count": 1038
     },
     {
       "artist": "Sting",
-      "play_count": 1022
+      "play_count": 1024
     },
     {
       "artist": "Jungle",
-      "play_count": 1012
+      "play_count": 1016
     },
     {
       "artist": "Natalia Przybysz",
-      "play_count": 968
+      "play_count": 970
     },
     {
       "artist": "Lenny Kravitz",
@@ -96,83 +96,83 @@
     },
     {
       "artist": "John Mayer",
-      "play_count": 942
+      "play_count": 945
     },
     {
       "artist": "Bruce Springsteen",
-      "play_count": 932
+      "play_count": 934
     },
     {
       "artist": "Maanam",
-      "play_count": 912
+      "play_count": 915
     },
     {
       "artist": "Foo Fighters",
-      "play_count": 911
+      "play_count": 914
     },
     {
       "artist": "Nick Cave & The Bad Seeds",
-      "play_count": 905
+      "play_count": 907
     },
     {
       "artist": "Queen",
-      "play_count": 879
+      "play_count": 883
     },
     {
       "artist": "Red Hot Chili Peppers",
       "play_count": 860
     },
     {
+      "artist": "Peter Gabriel",
+      "play_count": 850
+    },
+    {
       "artist": "Florence + the Machine",
-      "play_count": 848
+      "play_count": 849
     },
     {
       "artist": "Voo Voo",
-      "play_count": 843
+      "play_count": 845
     },
     {
       "artist": "Moby",
-      "play_count": 832
-    },
-    {
-      "artist": "Peter Gabriel",
-      "play_count": 831
+      "play_count": 836
     },
     {
       "artist": "Arctic Monkeys",
-      "play_count": 818
+      "play_count": 819
     },
     {
       "artist": "Iggy Pop",
-      "play_count": 801
+      "play_count": 802
     },
     {
       "artist": "Arlo Parks",
-      "play_count": 791
+      "play_count": 792
     },
     {
       "artist": "Black Pumas",
-      "play_count": 786
+      "play_count": 788
     },
     {
       "artist": "Prince",
-      "play_count": 782
+      "play_count": 786
     },
     {
       "artist": "Michael Kiwanuka",
-      "play_count": 776
+      "play_count": 778
     },
     {
       "artist": "Kings of Leon",
-      "play_count": 766
+      "play_count": 768
     },
     {
       "artist": "Coldplay",
-      "play_count": 751
+      "play_count": 753
     },
     {
       "artist": "Metallica",
-      "play_count": 738
+      "play_count": 740
     },
     {
       "artist": "Pearl Jam",
@@ -180,23 +180,23 @@
     },
     {
       "artist": "Royal Blood",
-      "play_count": 722
+      "play_count": 724
     },
     {
       "artist": "Amy Winehouse",
-      "play_count": 715
+      "play_count": 717
     },
     {
       "artist": "Foals",
-      "play_count": 712
+      "play_count": 715
     },
     {
       "artist": "Miles Kane",
-      "play_count": 696
+      "play_count": 697
     },
     {
       "artist": "Billie Eilish",
-      "play_count": 691
+      "play_count": 694
     },
     {
       "artist": "Brodka",
@@ -208,15 +208,15 @@
     },
     {
       "artist": "Jessie Ware",
-      "play_count": 675
+      "play_count": 677
     },
     {
       "artist": "Stevie Wonder",
-      "play_count": 669
+      "play_count": 670
     },
     {
       "artist": "Nirvana",
-      "play_count": 668
+      "play_count": 669
     },
     {
       "artist": "Krzysztof Zalewski",
@@ -224,15 +224,15 @@
     },
     {
       "artist": "Little Simz",
-      "play_count": 659
+      "play_count": 660
     },
     {
       "artist": "Aretha Franklin",
-      "play_count": 655
+      "play_count": 656
     },
     {
       "artist": "PJ Harvey",
-      "play_count": 650
+      "play_count": 653
     },
     {
       "artist": "Greta Van Fleet",
@@ -240,31 +240,31 @@
     },
     {
       "artist": "Jack White",
-      "play_count": 645
+      "play_count": 646
     },
     {
       "artist": "Kaleo",
-      "play_count": 640
-    },
-    {
-      "artist": "Chumbawamba",
-      "play_count": 629
+      "play_count": 643
     },
     {
       "artist": "Eric Clapton",
-      "play_count": 629
+      "play_count": 634
+    },
+    {
+      "artist": "Chumbawamba",
+      "play_count": 630
     },
     {
       "artist": "Queens of the Stone Age",
-      "play_count": 625
+      "play_count": 629
     },
     {
       "artist": "Bob Dylan",
-      "play_count": 606
+      "play_count": 610
     },
     {
       "artist": "Led Zeppelin",
-      "play_count": 604
+      "play_count": 605
     },
     {
       "artist": "Marvin Gaye",
@@ -272,75 +272,75 @@
     },
     {
       "artist": "Norah Jones",
-      "play_count": 600
+      "play_count": 601
+    },
+    {
+      "artist": "Johnny Cash",
+      "play_count": 599
     },
     {
       "artist": "Paolo Nutini",
       "play_count": 599
     },
     {
-      "artist": "Johnny Cash",
-      "play_count": 595
-    },
-    {
       "artist": "R.E.M.",
-      "play_count": 590
+      "play_count": 594
     },
     {
       "artist": "Joy Crookes",
-      "play_count": 584
+      "play_count": 586
     },
     {
       "artist": "Tame Impala",
       "play_count": 584
     },
     {
-      "artist": "Kate Bush",
+      "artist": "Björk",
       "play_count": 580
     },
     {
       "artist": "Broken Bells",
-      "play_count": 579
+      "play_count": 580
     },
     {
-      "artist": "Björk",
-      "play_count": 577
+      "artist": "Kate Bush",
+      "play_count": 580
     },
     {
       "artist": "Muse",
+      "play_count": 575
+    },
+    {
+      "artist": "Cold War Kids",
       "play_count": 574
     },
     {
       "artist": "Massive Attack",
-      "play_count": 573
-    },
-    {
-      "artist": "Cold War Kids",
-      "play_count": 572
+      "play_count": 574
     },
     {
       "artist": "Fleetwood Mac",
-      "play_count": 569
-    },
-    {
-      "artist": "Jorja Smith",
-      "play_count": 569
+      "play_count": 572
     },
     {
       "artist": "Jamiroquai",
-      "play_count": 568
+      "play_count": 571
+    },
+    {
+      "artist": "Jorja Smith",
+      "play_count": 571
     },
     {
       "artist": "Morcheeba",
-      "play_count": 567
-    },
-    {
-      "artist": "Alicia Keys",
-      "play_count": 562
+      "play_count": 568
     },
     {
       "artist": "Fontaines D.C.",
-      "play_count": 560
+      "play_count": 566
+    },
+    {
+      "artist": "Alicia Keys",
+      "play_count": 564
     },
     {
       "artist": "Dave Matthews Band",
@@ -352,67 +352,71 @@
     },
     {
       "artist": "Alabama Shakes",
-      "play_count": 551
+      "play_count": 553
     },
     {
       "artist": "The National",
-      "play_count": 550
+      "play_count": 553
     },
     {
       "artist": "Dezerter",
-      "play_count": 547
+      "play_count": 548
     },
     {
       "artist": "Hozier",
-      "play_count": 545
+      "play_count": 546
     },
     {
       "artist": "Organek",
-      "play_count": 545
+      "play_count": 546
     },
     {
       "artist": "Kaśka Sochacka",
-      "play_count": 540
+      "play_count": 541
     },
     {
       "artist": "Elton John",
-      "play_count": 529
+      "play_count": 532
+    },
+    {
+      "artist": "Lana Del Rey",
+      "play_count": 531
     },
     {
       "artist": "Curtis Harding",
       "play_count": 527
     },
     {
-      "artist": "Lana Del Rey",
-      "play_count": 527
-    },
-    {
       "artist": "Guns N' Roses",
-      "play_count": 521
+      "play_count": 524
     },
     {
       "artist": "Chris Stapleton",
-      "play_count": 519
+      "play_count": 520
     },
     {
       "artist": "John Lennon",
-      "play_count": 517
+      "play_count": 519
     },
     {
       "artist": "Oasis",
-      "play_count": 511
+      "play_count": 515
     },
     {
       "artist": "Radiohead",
-      "play_count": 509
+      "play_count": 512
+    },
+    {
+      "artist": "Nina Simone",
+      "play_count": 510
     },
     {
       "artist": "The Bamboos",
       "play_count": 508
     },
     {
-      "artist": "Nina Simone",
-      "play_count": 507
+      "artist": "Pink Floyd",
+      "play_count": 504
     },
     {
       "artist": "Rival Sons",
@@ -423,28 +427,24 @@
       "play_count": 503
     },
     {
-      "artist": "Pink Floyd",
-      "play_count": 501
-    },
-    {
       "artist": "The Heavy",
-      "play_count": 498
+      "play_count": 500
     },
     {
       "artist": "The Record Company",
-      "play_count": 494
+      "play_count": 495
     },
     {
       "artist": "IDLES",
-      "play_count": 492
+      "play_count": 493
     },
     {
       "artist": "The Strokes",
-      "play_count": 492
+      "play_count": 493
     },
     {
       "artist": "Black Pistol Fire",
-      "play_count": 490
+      "play_count": 491
     }
   ],
   "top_songs": [
@@ -461,12 +461,12 @@
     {
       "artist": "The Alan Parsons Project",
       "title": "Sirius",
-      "play_count": 251
+      "play_count": 252
     },
     {
       "artist": "Bruce Cockburn",
       "title": "The Blues Got the World...",
-      "play_count": 214
+      "play_count": 215
     },
     {
       "artist": "Earth",
@@ -481,7 +481,7 @@
     {
       "artist": "Monika Borzym, Kuba Badach, Wojciech Waglewski, Zbigniew Zamachowski",
       "title": "Tango Nowy Świat",
-      "play_count": 187
+      "play_count": 188
     },
     {
       "artist": "Fisz Emade Tworzywo",
@@ -521,7 +521,7 @@
     {
       "artist": "Florence + the Machine",
       "title": "King",
-      "play_count": 139
+      "play_count": 140
     },
     {
       "artist": "Dezerter",
@@ -601,7 +601,7 @@
     {
       "artist": "Harry Styles",
       "title": "Watermelon Sugar",
-      "play_count": 102
+      "play_count": 103
     },
     {
       "artist": "Peter Bjorn And John",
@@ -659,6 +659,11 @@
       "play_count": 96
     },
     {
+      "artist": "John Lennon",
+      "title": "Imagine",
+      "play_count": 95
+    },
+    {
       "artist": "Lianne La Havas",
       "title": "Can't Fight",
       "play_count": 95
@@ -669,13 +674,13 @@
       "play_count": 94
     },
     {
-      "artist": "John Lennon",
-      "title": "Imagine",
-      "play_count": 94
-    },
-    {
       "artist": "Dolly Parton",
       "title": "Jolene",
+      "play_count": 92
+    },
+    {
+      "artist": "Faith No More",
+      "title": "Midlife Crisis",
       "play_count": 92
     },
     {
@@ -699,14 +704,14 @@
       "play_count": 91
     },
     {
-      "artist": "Faith No More",
-      "title": "Midlife Crisis",
-      "play_count": 91
-    },
-    {
       "artist": "Gregory Porter",
       "title": "Revival",
       "play_count": 91
+    },
+    {
+      "artist": "Bobby Gillespie & Jehnny Beth",
+      "title": "Stones of Silence",
+      "play_count": 90
     },
     {
       "artist": "Guns N' Roses",
@@ -716,6 +721,11 @@
     {
       "artist": "Jungle",
       "title": "All Of The Time",
+      "play_count": 90
+    },
+    {
+      "artist": "My Morning Jacket",
+      "title": "Love Love Love",
       "play_count": 90
     },
     {
@@ -734,18 +744,8 @@
       "play_count": 90
     },
     {
-      "artist": "Bobby Gillespie & Jehnny Beth",
-      "title": "Stones of Silence",
-      "play_count": 89
-    },
-    {
       "artist": "Edwyn Collins",
       "title": "A Girl Like You",
-      "play_count": 89
-    },
-    {
-      "artist": "My Morning Jacket",
-      "title": "Love Love Love",
       "play_count": 89
     },
     {
@@ -759,6 +759,11 @@
       "play_count": 88
     },
     {
+      "artist": "David Bowie",
+      "title": "Heroes",
+      "play_count": 88
+    },
+    {
       "artist": "Maanam",
       "title": "Lipstick on the Glass",
       "play_count": 88
@@ -769,8 +774,8 @@
       "play_count": 87
     },
     {
-      "artist": "David Bowie",
-      "title": "Heroes",
+      "artist": "Dido",
+      "title": "Here With Me",
       "play_count": 87
     },
     {
@@ -782,11 +787,6 @@
       "artist": "The Redaktors",
       "title": "Policzę do trzech",
       "play_count": 87
-    },
-    {
-      "artist": "Dido",
-      "title": "Here With Me",
-      "play_count": 86
     },
     {
       "artist": "Elton John",
@@ -859,6 +859,11 @@
       "play_count": 84
     },
     {
+      "artist": "Jill Scott",
+      "title": "Lovely Day",
+      "play_count": 84
+    },
+    {
       "artist": "Stone Temple Pilots",
       "title": "Fare Thee Well",
       "play_count": 84
@@ -881,11 +886,6 @@
     {
       "artist": "Hooverphonic",
       "title": "Summer Sun",
-      "play_count": 83
-    },
-    {
-      "artist": "Jill Scott",
-      "title": "Lovely Day",
       "play_count": 83
     },
     {
@@ -924,6 +924,11 @@
       "play_count": 82
     },
     {
+      "artist": "Guts",
+      "title": "And the Living Is Easy",
+      "play_count": 82
+    },
+    {
       "artist": "Kaleo",
       "title": "Hey Gringo",
       "play_count": 82
@@ -941,11 +946,6 @@
     {
       "artist": "Pablopavo i Ludziki",
       "title": "Prowadzimy czynności",
-      "play_count": 82
-    },
-    {
-      "artist": "Pastor T.L. Barrett & The Youth For Christ Choir",
-      "title": "Nobody Knows",
       "play_count": 82
     }
   ],
@@ -976,7 +976,7 @@
     },
     {
       "year": "2026",
-      "song_count": 84166
+      "song_count": 85907
     }
   ],
   "top_artists_by_year": {
@@ -1475,83 +1475,83 @@
     "2026": [
       {
         "artist": "The Rolling Stones",
-        "play_count": 349
+        "play_count": 356
       },
       {
         "artist": "Peter Gabriel",
-        "play_count": 225
+        "play_count": 244
       },
       {
         "artist": "Jungle",
-        "play_count": 222
+        "play_count": 226
       },
       {
         "artist": "Jessie Ware",
-        "play_count": 187
+        "play_count": 189
       },
       {
         "artist": "Voo Voo",
-        "play_count": 184
+        "play_count": 186
       },
       {
         "artist": "Queens of the Stone Age",
-        "play_count": 180
-      },
-      {
-        "artist": "Arlo Parks",
-        "play_count": 179
+        "play_count": 184
       },
       {
         "artist": "Fontaines D.C.",
-        "play_count": 177
+        "play_count": 183
+      },
+      {
+        "artist": "Arlo Parks",
+        "play_count": 180
       },
       {
         "artist": "Antony Szmierek",
-        "play_count": 175
+        "play_count": 177
       },
       {
         "artist": "Florence + the Machine",
-        "play_count": 166
+        "play_count": 167
       },
       {
         "artist": "U2",
-        "play_count": 156
-      },
-      {
-        "artist": "David Bowie",
-        "play_count": 148
+        "play_count": 163
       },
       {
         "artist": "Editors",
-        "play_count": 146
+        "play_count": 152
+      },
+      {
+        "artist": "David Bowie",
+        "play_count": 149
       },
       {
         "artist": "The Beatles",
-        "play_count": 144
+        "play_count": 147
       },
       {
         "artist": "Foo Fighters",
-        "play_count": 134
+        "play_count": 137
       },
       {
         "artist": "Archive",
-        "play_count": 128
-      },
-      {
-        "artist": "Nick Cave & The Bad Seeds",
-        "play_count": 127
+        "play_count": 131
       },
       {
         "artist": "Queen",
-        "play_count": 127
+        "play_count": 131
+      },
+      {
+        "artist": "Nick Cave & The Bad Seeds",
+        "play_count": 129
       },
       {
         "artist": "Natalia Przybysz",
-        "play_count": 126
+        "play_count": 128
       },
       {
         "artist": "Future Islands",
-        "play_count": 125
+        "play_count": 127
       }
     ]
   },
@@ -2172,17 +2172,17 @@
       {
         "artist": "Fontaines D.C.",
         "title": "Marianne",
-        "play_count": 49
+        "play_count": 50
       },
       {
         "artist": "Gary Jules & Michael Andrews",
         "title": "Mad World",
-        "play_count": 48
+        "play_count": 49
       },
       {
         "artist": "The Alan Parsons Project",
         "title": "Sirius",
-        "play_count": 47
+        "play_count": 48
       },
       {
         "artist": "The Rolling Stones",
@@ -2192,12 +2192,17 @@
       {
         "artist": "Bruce Cockburn",
         "title": "The Blues Got the World...",
-        "play_count": 44
+        "play_count": 45
       },
       {
         "artist": "Selah Sue & The Gallands & Stéphane Galland & Elvin Galland",
         "title": "Movin'",
         "play_count": 42
+      },
+      {
+        "artist": "Cigarettes After Sex",
+        "title": "Twizzler",
+        "play_count": 40
       },
       {
         "artist": "Spięty",
@@ -2208,11 +2213,6 @@
         "artist": "Voo Voo & Daria ze Śląska",
         "title": "Na moment",
         "play_count": 40
-      },
-      {
-        "artist": "Cigarettes After Sex",
-        "title": "Twizzler",
-        "play_count": 39
       },
       {
         "artist": "Kuba Folwarczny",
@@ -2591,7 +2591,7 @@
       },
       {
         "month": "11",
-        "song_count": 5339
+        "song_count": 7080
       }
     ]
   },
@@ -2915,621 +2915,11 @@
       },
       {
         "month": "11",
-        "new_song_count": 1363
+        "new_song_count": 1831
       }
     ]
   },
   "artist_rank_timeline": {
-    "The Black Keys": [
-      {
-        "year": "2020",
-        "rank": 32,
-        "play_count": 77
-      },
-      {
-        "year": "2021",
-        "rank": 7,
-        "play_count": 246
-      },
-      {
-        "year": "2022",
-        "rank": 5,
-        "play_count": 232
-      },
-      {
-        "year": "2023",
-        "rank": 8,
-        "play_count": 192
-      },
-      {
-        "year": "2024",
-        "rank": 3,
-        "play_count": 207
-      },
-      {
-        "year": "2025",
-        "rank": 42,
-        "play_count": 98
-      },
-      {
-        "year": "2026",
-        "rank": 43,
-        "play_count": 105
-      }
-    ],
-    "Chumbawamba": [
-      {
-        "year": "2020",
-        "rank": 7,
-        "play_count": 108
-      },
-      {
-        "year": "2021",
-        "rank": 13,
-        "play_count": 202
-      },
-      {
-        "year": "2022",
-        "rank": 21,
-        "play_count": 145
-      },
-      {
-        "year": "2023",
-        "rank": 88,
-        "play_count": 96
-      },
-      {
-        "year": "2024",
-        "rank": 471,
-        "play_count": 32
-      }
-    ],
-    "Royal Blood": [
-      {
-        "year": "2021",
-        "rank": 38,
-        "play_count": 136
-      },
-      {
-        "year": "2022",
-        "rank": 87,
-        "play_count": 93
-      },
-      {
-        "year": "2023",
-        "rank": 16,
-        "play_count": 163
-      },
-      {
-        "year": "2024",
-        "rank": 56,
-        "play_count": 103
-      },
-      {
-        "year": "2025",
-        "rank": 63,
-        "play_count": 86
-      },
-      {
-        "year": "2026",
-        "rank": 56,
-        "play_count": 95
-      }
-    ],
-    "The Rolling Stones": [
-      {
-        "year": "2020",
-        "rank": 4,
-        "play_count": 148
-      },
-      {
-        "year": "2021",
-        "rank": 2,
-        "play_count": 301
-      },
-      {
-        "year": "2022",
-        "rank": 2,
-        "play_count": 298
-      },
-      {
-        "year": "2023",
-        "rank": 1,
-        "play_count": 353
-      },
-      {
-        "year": "2024",
-        "rank": 1,
-        "play_count": 265
-      },
-      {
-        "year": "2025",
-        "rank": 1,
-        "play_count": 193
-      },
-      {
-        "year": "2026",
-        "rank": 1,
-        "play_count": 349
-      }
-    ],
-    "Fontaines D.C.": [
-      {
-        "year": "2024",
-        "rank": 18,
-        "play_count": 134
-      },
-      {
-        "year": "2025",
-        "rank": 22,
-        "play_count": 119
-      },
-      {
-        "year": "2026",
-        "rank": 8,
-        "play_count": 177
-      }
-    ],
-    "Red Hot Chili Peppers": [
-      {
-        "year": "2021",
-        "rank": 27,
-        "play_count": 156
-      },
-      {
-        "year": "2022",
-        "rank": 4,
-        "play_count": 286
-      },
-      {
-        "year": "2023",
-        "rank": 25,
-        "play_count": 146
-      },
-      {
-        "year": "2024",
-        "rank": 47,
-        "play_count": 111
-      },
-      {
-        "year": "2025",
-        "rank": 101,
-        "play_count": 75
-      }
-    ],
-    "Foo Fighters": [
-      {
-        "year": "2021",
-        "rank": 14,
-        "play_count": 199
-      },
-      {
-        "year": "2022",
-        "rank": 37,
-        "play_count": 128
-      },
-      {
-        "year": "2023",
-        "rank": 20,
-        "play_count": 152
-      },
-      {
-        "year": "2024",
-        "rank": 40,
-        "play_count": 115
-      },
-      {
-        "year": "2025",
-        "rank": 10,
-        "play_count": 143
-      },
-      {
-        "year": "2026",
-        "rank": 15,
-        "play_count": 134
-      }
-    ],
-    "Iggy Pop": [
-      {
-        "year": "2021",
-        "rank": 90,
-        "play_count": 94
-      },
-      {
-        "year": "2022",
-        "rank": 64,
-        "play_count": 102
-      },
-      {
-        "year": "2023",
-        "rank": 5,
-        "play_count": 219
-      },
-      {
-        "year": "2024",
-        "rank": 14,
-        "play_count": 142
-      },
-      {
-        "year": "2025",
-        "rank": 27,
-        "play_count": 112
-      },
-      {
-        "year": "2026",
-        "rank": 64,
-        "play_count": 91
-      }
-    ],
-    "Lenny Kravitz": [
-      {
-        "year": "2020",
-        "rank": 26,
-        "play_count": 82
-      },
-      {
-        "year": "2021",
-        "rank": 8,
-        "play_count": 243
-      },
-      {
-        "year": "2022",
-        "rank": 19,
-        "play_count": 154
-      },
-      {
-        "year": "2023",
-        "rank": 29,
-        "play_count": 143
-      },
-      {
-        "year": "2024",
-        "rank": 10,
-        "play_count": 162
-      },
-      {
-        "year": "2025",
-        "rank": 38,
-        "play_count": 100
-      },
-      {
-        "year": "2026",
-        "rank": 86,
-        "play_count": 81
-      }
-    ],
-    "Arctic Monkeys": [
-      {
-        "year": "2020",
-        "rank": 75,
-        "play_count": 60
-      },
-      {
-        "year": "2021",
-        "rank": 23,
-        "play_count": 168
-      },
-      {
-        "year": "2022",
-        "rank": 14,
-        "play_count": 166
-      },
-      {
-        "year": "2023",
-        "rank": 7,
-        "play_count": 193
-      },
-      {
-        "year": "2024",
-        "rank": 48,
-        "play_count": 110
-      },
-      {
-        "year": "2025",
-        "rank": 138,
-        "play_count": 65
-      }
-    ],
-    "Elvis Presley": [
-      {
-        "year": "2020",
-        "rank": 10,
-        "play_count": 101
-      },
-      {
-        "year": "2021",
-        "rank": 65,
-        "play_count": 106
-      },
-      {
-        "year": "2022",
-        "rank": 35,
-        "play_count": 130
-      },
-      {
-        "year": "2023",
-        "rank": 93,
-        "play_count": 94
-      },
-      {
-        "year": "2024",
-        "rank": 73,
-        "play_count": 90
-      },
-      {
-        "year": "2025",
-        "rank": 93,
-        "play_count": 77
-      },
-      {
-        "year": "2026",
-        "rank": 76,
-        "play_count": 85
-      }
-    ],
-    "Sting": [
-      {
-        "year": "2020",
-        "rank": 13,
-        "play_count": 98
-      },
-      {
-        "year": "2021",
-        "rank": 3,
-        "play_count": 300
-      },
-      {
-        "year": "2022",
-        "rank": 7,
-        "play_count": 214
-      },
-      {
-        "year": "2023",
-        "rank": 86,
-        "play_count": 98
-      },
-      {
-        "year": "2024",
-        "rank": 42,
-        "play_count": 113
-      },
-      {
-        "year": "2025",
-        "rank": 36,
-        "play_count": 101
-      },
-      {
-        "year": "2026",
-        "rank": 52,
-        "play_count": 98
-      }
-    ],
-    "Foals": [
-      {
-        "year": "2022",
-        "rank": 56,
-        "play_count": 109
-      },
-      {
-        "year": "2023",
-        "rank": 19,
-        "play_count": 152
-      },
-      {
-        "year": "2024",
-        "rank": 27,
-        "play_count": 125
-      },
-      {
-        "year": "2025",
-        "rank": 16,
-        "play_count": 130
-      },
-      {
-        "year": "2026",
-        "rank": 24,
-        "play_count": 120
-      }
-    ],
-    "Maanam": [
-      {
-        "year": "2020",
-        "rank": 6,
-        "play_count": 140
-      },
-      {
-        "year": "2021",
-        "rank": 12,
-        "play_count": 214
-      },
-      {
-        "year": "2022",
-        "rank": 46,
-        "play_count": 117
-      },
-      {
-        "year": "2023",
-        "rank": 33,
-        "play_count": 140
-      },
-      {
-        "year": "2024",
-        "rank": 62,
-        "play_count": 97
-      },
-      {
-        "year": "2025",
-        "rank": 49,
-        "play_count": 91
-      },
-      {
-        "year": "2026",
-        "rank": 33,
-        "play_count": 113
-      }
-    ],
-    "Krzysztof Zalewski": [
-      {
-        "year": "2020",
-        "rank": 9,
-        "play_count": 102
-      },
-      {
-        "year": "2021",
-        "rank": 56,
-        "play_count": 113
-      },
-      {
-        "year": "2022",
-        "rank": 75,
-        "play_count": 98
-      },
-      {
-        "year": "2023",
-        "rank": 131,
-        "play_count": 81
-      },
-      {
-        "year": "2024",
-        "rank": 7,
-        "play_count": 169
-      },
-      {
-        "year": "2025",
-        "rank": 346,
-        "play_count": 40
-      }
-    ],
-    "Antony Szmierek": [
-      {
-        "year": "2025",
-        "rank": 32,
-        "play_count": 106
-      },
-      {
-        "year": "2026",
-        "rank": 9,
-        "play_count": 175
-      }
-    ],
-    "The Beatles": [
-      {
-        "year": "2020",
-        "rank": 3,
-        "play_count": 150
-      },
-      {
-        "year": "2021",
-        "rank": 4,
-        "play_count": 280
-      },
-      {
-        "year": "2022",
-        "rank": 1,
-        "play_count": 320
-      },
-      {
-        "year": "2023",
-        "rank": 4,
-        "play_count": 237
-      },
-      {
-        "year": "2024",
-        "rank": 9,
-        "play_count": 165
-      },
-      {
-        "year": "2025",
-        "rank": 21,
-        "play_count": 123
-      },
-      {
-        "year": "2026",
-        "rank": 14,
-        "play_count": 144
-      }
-    ],
-    "Amy Winehouse": [
-      {
-        "year": "2020",
-        "rank": 74,
-        "play_count": 60
-      },
-      {
-        "year": "2021",
-        "rank": 17,
-        "play_count": 186
-      },
-      {
-        "year": "2022",
-        "rank": 17,
-        "play_count": 159
-      },
-      {
-        "year": "2023",
-        "rank": 42,
-        "play_count": 132
-      },
-      {
-        "year": "2024",
-        "rank": 49,
-        "play_count": 108
-      },
-      {
-        "year": "2025",
-        "rank": 593,
-        "play_count": 28
-      }
-    ],
-    "Florence + the Machine": [
-      {
-        "year": "2022",
-        "rank": 8,
-        "play_count": 213
-      },
-      {
-        "year": "2023",
-        "rank": 40,
-        "play_count": 133
-      },
-      {
-        "year": "2024",
-        "rank": 41,
-        "play_count": 113
-      },
-      {
-        "year": "2025",
-        "rank": 15,
-        "play_count": 130
-      },
-      {
-        "year": "2026",
-        "rank": 10,
-        "play_count": 166
-      }
-    ],
-    "Kasia Lins": [
-      {
-        "year": "2023",
-        "rank": 85,
-        "play_count": 98
-      },
-      {
-        "year": "2024",
-        "rank": 143,
-        "play_count": 70
-      },
-      {
-        "year": "2025",
-        "rank": 5,
-        "play_count": 159
-      },
-      {
-        "year": "2026",
-        "rank": 27,
-        "play_count": 118
-      }
-    ],
     "Jessie Ware": [
       {
         "year": "2020",
@@ -3564,39 +2954,7 @@
       {
         "year": "2026",
         "rank": 4,
-        "play_count": 187
-      }
-    ],
-    "Kings of Leon": [
-      {
-        "year": "2021",
-        "rank": 98,
-        "play_count": 90
-      },
-      {
-        "year": "2022",
-        "rank": 65,
-        "play_count": 101
-      },
-      {
-        "year": "2023",
-        "rank": 57,
-        "play_count": 113
-      },
-      {
-        "year": "2024",
-        "rank": 6,
-        "play_count": 183
-      },
-      {
-        "year": "2025",
-        "rank": 14,
-        "play_count": 139
-      },
-      {
-        "year": "2026",
-        "rank": 28,
-        "play_count": 118
+        "play_count": 189
       }
     ],
     "Voo Voo": [
@@ -3633,204 +2991,76 @@
       {
         "year": "2026",
         "rank": 5,
-        "play_count": 184
+        "play_count": 186
       }
     ],
-    "Arlo Parks": [
+    "Bruce Springsteen": [
+      {
+        "year": "2020",
+        "rank": 1,
+        "play_count": 164
+      },
       {
         "year": "2021",
-        "rank": 18,
-        "play_count": 184
+        "rank": 21,
+        "play_count": 179
       },
       {
         "year": "2022",
-        "rank": 68,
-        "play_count": 100
+        "rank": 28,
+        "play_count": 135
       },
       {
         "year": "2023",
-        "rank": 37,
-        "play_count": 136
+        "rank": 72,
+        "play_count": 105
       },
       {
         "year": "2024",
-        "rank": 72,
+        "rank": 67,
+        "play_count": 93
+      },
+      {
+        "year": "2025",
+        "rank": 7,
+        "play_count": 153
+      },
+      {
+        "year": "2026",
+        "rank": 43,
+        "play_count": 105
+      }
+    ],
+    "Kings of Leon": [
+      {
+        "year": "2021",
+        "rank": 98,
         "play_count": 90
       },
       {
-        "year": "2025",
-        "rank": 101,
-        "play_count": 75
-      },
-      {
-        "year": "2026",
-        "rank": 7,
-        "play_count": 179
-      }
-    ],
-    "Black Pumas": [
-      {
-        "year": "2021",
-        "rank": 93,
-        "play_count": 92
-      },
-      {
         "year": "2022",
-        "rank": 54,
+        "rank": 65,
+        "play_count": 101
+      },
+      {
+        "year": "2023",
+        "rank": 57,
         "play_count": 113
       },
       {
-        "year": "2023",
-        "rank": 10,
-        "play_count": 187
-      },
-      {
         "year": "2024",
-        "rank": 17,
-        "play_count": 134
-      },
-      {
-        "year": "2025",
-        "rank": 17,
-        "play_count": 128
-      },
-      {
-        "year": "2026",
-        "rank": 70,
-        "play_count": 87
-      }
-    ],
-    "Billie Eilish": [
-      {
-        "year": "2020",
-        "rank": 22,
-        "play_count": 86
-      },
-      {
-        "year": "2021",
-        "rank": 24,
-        "play_count": 159
-      },
-      {
-        "year": "2022",
-        "rank": 60,
-        "play_count": 107
-      },
-      {
-        "year": "2023",
-        "rank": 53,
-        "play_count": 122
-      },
-      {
-        "year": "2024",
-        "rank": 31,
-        "play_count": 123
-      },
-      {
-        "year": "2025",
-        "rank": 295,
-        "play_count": 45
-      }
-    ],
-    "Natalia Przybysz": [
-      {
-        "year": "2020",
-        "rank": 51,
-        "play_count": 68
-      },
-      {
-        "year": "2021",
-        "rank": 30,
-        "play_count": 146
-      },
-      {
-        "year": "2022",
-        "rank": 15,
-        "play_count": 165
-      },
-      {
-        "year": "2023",
-        "rank": 11,
-        "play_count": 187
-      },
-      {
-        "year": "2024",
-        "rank": 22,
-        "play_count": 130
-      },
-      {
-        "year": "2025",
-        "rank": 9,
-        "play_count": 146
-      },
-      {
-        "year": "2026",
-        "rank": 19,
-        "play_count": 126
-      }
-    ],
-    "Michael Kiwanuka": [
-      {
-        "year": "2020",
-        "rank": 77,
-        "play_count": 60
-      },
-      {
-        "year": "2021",
-        "rank": 11,
-        "play_count": 216
-      },
-      {
-        "year": "2022",
-        "rank": 22,
-        "play_count": 145
-      },
-      {
-        "year": "2023",
-        "rank": 36,
-        "play_count": 138
-      },
-      {
-        "year": "2024",
-        "rank": 15,
-        "play_count": 142
-      },
-      {
-        "year": "2025",
-        "rank": 414,
-        "play_count": 36
-      }
-    ],
-    "John Mayer": [
-      {
-        "year": "2021",
         "rank": 6,
-        "play_count": 252
-      },
-      {
-        "year": "2022",
-        "rank": 12,
-        "play_count": 186
-      },
-      {
-        "year": "2023",
-        "rank": 14,
-        "play_count": 172
-      },
-      {
-        "year": "2024",
-        "rank": 20,
-        "play_count": 133
+        "play_count": 183
       },
       {
         "year": "2025",
-        "rank": 106,
-        "play_count": 73
+        "rank": 14,
+        "play_count": 139
       },
       {
         "year": "2026",
-        "rank": 99,
-        "play_count": 75
+        "rank": 27,
+        "play_count": 120
       }
     ],
     "Queens of the Stone Age": [
@@ -3862,6 +3092,129 @@
       {
         "year": "2026",
         "rank": 6,
+        "play_count": 184
+      }
+    ],
+    "Chumbawamba": [
+      {
+        "year": "2020",
+        "rank": 7,
+        "play_count": 108
+      },
+      {
+        "year": "2021",
+        "rank": 13,
+        "play_count": 202
+      },
+      {
+        "year": "2022",
+        "rank": 21,
+        "play_count": 145
+      },
+      {
+        "year": "2023",
+        "rank": 88,
+        "play_count": 96
+      },
+      {
+        "year": "2024",
+        "rank": 471,
+        "play_count": 32
+      }
+    ],
+    "Depeche Mode": [
+      {
+        "year": "2020",
+        "rank": 27,
+        "play_count": 80
+      },
+      {
+        "year": "2021",
+        "rank": 10,
+        "play_count": 228
+      },
+      {
+        "year": "2022",
+        "rank": 20,
+        "play_count": 150
+      },
+      {
+        "year": "2023",
+        "rank": 3,
+        "play_count": 239
+      },
+      {
+        "year": "2024",
+        "rank": 39,
+        "play_count": 115
+      },
+      {
+        "year": "2025",
+        "rank": 35,
+        "play_count": 101
+      },
+      {
+        "year": "2026",
+        "rank": 21,
+        "play_count": 125
+      }
+    ],
+    "Florence + the Machine": [
+      {
+        "year": "2022",
+        "rank": 8,
+        "play_count": 213
+      },
+      {
+        "year": "2023",
+        "rank": 40,
+        "play_count": 133
+      },
+      {
+        "year": "2024",
+        "rank": 41,
+        "play_count": 113
+      },
+      {
+        "year": "2025",
+        "rank": 15,
+        "play_count": 130
+      },
+      {
+        "year": "2026",
+        "rank": 10,
+        "play_count": 167
+      }
+    ],
+    "Arlo Parks": [
+      {
+        "year": "2021",
+        "rank": 18,
+        "play_count": 184
+      },
+      {
+        "year": "2022",
+        "rank": 68,
+        "play_count": 100
+      },
+      {
+        "year": "2023",
+        "rank": 37,
+        "play_count": 136
+      },
+      {
+        "year": "2024",
+        "rank": 72,
+        "play_count": 90
+      },
+      {
+        "year": "2025",
+        "rank": 101,
+        "play_count": 75
+      },
+      {
+        "year": "2026",
+        "rank": 8,
         "play_count": 180
       }
     ],
@@ -3899,145 +3252,108 @@
       {
         "year": "2026",
         "rank": 11,
-        "play_count": 156
+        "play_count": 163
       }
     ],
-    "Jungle": [
-      {
-        "year": "2021",
-        "rank": 25,
-        "play_count": 159
-      },
-      {
-        "year": "2022",
-        "rank": 52,
-        "play_count": 114
-      },
-      {
-        "year": "2023",
-        "rank": 13,
-        "play_count": 174
-      },
-      {
-        "year": "2024",
-        "rank": 8,
-        "play_count": 168
-      },
-      {
-        "year": "2025",
-        "rank": 3,
-        "play_count": 162
-      },
-      {
-        "year": "2026",
-        "rank": 3,
-        "play_count": 222
-      }
-    ],
-    "Fisz Emade Tworzywo": [
+    "The Beatles": [
       {
         "year": "2020",
-        "rank": 41,
-        "play_count": 72
-      },
-      {
-        "year": "2021",
-        "rank": 5,
-        "play_count": 252
-      },
-      {
-        "year": "2022",
-        "rank": 6,
-        "play_count": 231
-      },
-      {
-        "year": "2023",
-        "rank": 15,
-        "play_count": 169
-      },
-      {
-        "year": "2024",
-        "rank": 24,
-        "play_count": 129
-      },
-      {
-        "year": "2025",
-        "rank": 2,
-        "play_count": 183
-      },
-      {
-        "year": "2026",
-        "rank": 32,
-        "play_count": 113
-      }
-    ],
-    "Depeche Mode": [
-      {
-        "year": "2020",
-        "rank": 27,
-        "play_count": 80
-      },
-      {
-        "year": "2021",
-        "rank": 10,
-        "play_count": 228
-      },
-      {
-        "year": "2022",
-        "rank": 20,
+        "rank": 3,
         "play_count": 150
       },
       {
-        "year": "2023",
-        "rank": 3,
-        "play_count": 239
-      },
-      {
-        "year": "2024",
-        "rank": 39,
-        "play_count": 115
-      },
-      {
-        "year": "2025",
-        "rank": 35,
-        "play_count": 101
-      },
-      {
-        "year": "2026",
-        "rank": 21,
-        "play_count": 124
-      }
-    ],
-    "Peter Gabriel": [
-      {
         "year": "2021",
-        "rank": 85,
-        "play_count": 96
+        "rank": 4,
+        "play_count": 280
       },
       {
         "year": "2022",
-        "rank": 206,
-        "play_count": 59
+        "rank": 1,
+        "play_count": 320
       },
       {
         "year": "2023",
-        "rank": 6,
-        "play_count": 195
+        "rank": 4,
+        "play_count": 237
       },
       {
         "year": "2024",
-        "rank": 54,
-        "play_count": 106
+        "rank": 9,
+        "play_count": 165
       },
       {
         "year": "2025",
-        "rank": 24,
-        "play_count": 116
+        "rank": 21,
+        "play_count": 123
       },
       {
         "year": "2026",
-        "rank": 2,
-        "play_count": 225
+        "rank": 14,
+        "play_count": 147
+      }
+    ],
+    "Black Pumas": [
+      {
+        "year": "2021",
+        "rank": 93,
+        "play_count": 92
+      },
+      {
+        "year": "2022",
+        "rank": 54,
+        "play_count": 113
+      },
+      {
+        "year": "2023",
+        "rank": 10,
+        "play_count": 187
+      },
+      {
+        "year": "2024",
+        "rank": 17,
+        "play_count": 134
+      },
+      {
+        "year": "2025",
+        "rank": 17,
+        "play_count": 128
+      },
+      {
+        "year": "2026",
+        "rank": 70,
+        "play_count": 89
+      }
+    ],
+    "Amy Winehouse": [
+      {
+        "year": "2020",
+        "rank": 74,
+        "play_count": 60
+      },
+      {
+        "year": "2021",
+        "rank": 17,
+        "play_count": 186
+      },
+      {
+        "year": "2022",
+        "rank": 17,
+        "play_count": 159
+      },
+      {
+        "year": "2023",
+        "rank": 42,
+        "play_count": 132
+      },
+      {
+        "year": "2024",
+        "rank": 49,
+        "play_count": 108
+      },
+      {
+        "year": "2025",
+        "rank": 593,
+        "play_count": 28
       }
     ],
     "Coldplay": [
@@ -4073,158 +3389,45 @@
       },
       {
         "year": "2026",
-        "rank": 85,
-        "play_count": 81
+        "rank": 84,
+        "play_count": 83
       }
     ],
-    "Queen": [
+    "The Black Keys": [
       {
         "year": "2020",
-        "rank": 2,
-        "play_count": 155
+        "rank": 32,
+        "play_count": 77
       },
       {
         "year": "2021",
-        "rank": 22,
-        "play_count": 176
-      },
-      {
-        "year": "2022",
-        "rank": 48,
-        "play_count": 117
-      },
-      {
-        "year": "2023",
-        "rank": 49,
-        "play_count": 124
-      },
-      {
-        "year": "2024",
-        "rank": 133,
-        "play_count": 72
-      },
-      {
-        "year": "2025",
-        "rank": 31,
-        "play_count": 108
-      },
-      {
-        "year": "2026",
-        "rank": 18,
-        "play_count": 127
-      }
-    ],
-    "Metallica": [
-      {
-        "year": "2020",
-        "rank": 81,
-        "play_count": 58
-      },
-      {
-        "year": "2021",
-        "rank": 48,
-        "play_count": 124
-      },
-      {
-        "year": "2022",
-        "rank": 43,
-        "play_count": 121
-      },
-      {
-        "year": "2023",
-        "rank": 17,
-        "play_count": 156
-      },
-      {
-        "year": "2024",
-        "rank": 104,
-        "play_count": 79
-      },
-      {
-        "year": "2025",
-        "rank": 39,
-        "play_count": 100
-      },
-      {
-        "year": "2026",
-        "rank": 50,
-        "play_count": 100
-      }
-    ],
-    "Bruce Springsteen": [
-      {
-        "year": "2020",
-        "rank": 1,
-        "play_count": 164
-      },
-      {
-        "year": "2021",
-        "rank": 21,
-        "play_count": 179
-      },
-      {
-        "year": "2022",
-        "rank": 28,
-        "play_count": 135
-      },
-      {
-        "year": "2023",
-        "rank": 72,
-        "play_count": 105
-      },
-      {
-        "year": "2024",
-        "rank": 67,
-        "play_count": 93
-      },
-      {
-        "year": "2025",
         "rank": 7,
-        "play_count": 153
+        "play_count": 246
+      },
+      {
+        "year": "2022",
+        "rank": 5,
+        "play_count": 232
+      },
+      {
+        "year": "2023",
+        "rank": 8,
+        "play_count": 192
+      },
+      {
+        "year": "2024",
+        "rank": 3,
+        "play_count": 207
+      },
+      {
+        "year": "2025",
+        "rank": 42,
+        "play_count": 98
       },
       {
         "year": "2026",
         "rank": 46,
-        "play_count": 103
-      }
-    ],
-    "Pearl Jam": [
-      {
-        "year": "2020",
-        "rank": 14,
-        "play_count": 96
-      },
-      {
-        "year": "2021",
-        "rank": 19,
-        "play_count": 183
-      },
-      {
-        "year": "2022",
-        "rank": 31,
-        "play_count": 133
-      },
-      {
-        "year": "2023",
-        "rank": 45,
-        "play_count": 127
-      },
-      {
-        "year": "2024",
-        "rank": 33,
-        "play_count": 122
-      },
-      {
-        "year": "2025",
-        "rank": 273,
-        "play_count": 47
-      }
-    ],
-    "Daria Zawiałow": [
-      {
-        "year": "2020",
-        "rank": 8,
-        "play_count": 108
+        "play_count": 105
       }
     ],
     "The Cure": [
@@ -4260,15 +3463,382 @@
       },
       {
         "year": "2026",
-        "rank": 62,
+        "rank": 60,
+        "play_count": 95
+      }
+    ],
+    "Jungle": [
+      {
+        "year": "2021",
+        "rank": 25,
+        "play_count": 159
+      },
+      {
+        "year": "2022",
+        "rank": 52,
+        "play_count": 114
+      },
+      {
+        "year": "2023",
+        "rank": 13,
+        "play_count": 174
+      },
+      {
+        "year": "2024",
+        "rank": 8,
+        "play_count": 168
+      },
+      {
+        "year": "2025",
+        "rank": 3,
+        "play_count": 162
+      },
+      {
+        "year": "2026",
+        "rank": 3,
+        "play_count": 226
+      }
+    ],
+    "Lenny Kravitz": [
+      {
+        "year": "2020",
+        "rank": 26,
+        "play_count": 82
+      },
+      {
+        "year": "2021",
+        "rank": 8,
+        "play_count": 243
+      },
+      {
+        "year": "2022",
+        "rank": 19,
+        "play_count": 154
+      },
+      {
+        "year": "2023",
+        "rank": 29,
+        "play_count": 143
+      },
+      {
+        "year": "2024",
+        "rank": 10,
+        "play_count": 162
+      },
+      {
+        "year": "2025",
+        "rank": 38,
+        "play_count": 100
+      },
+      {
+        "year": "2026",
+        "rank": 88,
+        "play_count": 81
+      }
+    ],
+    "Arctic Monkeys": [
+      {
+        "year": "2020",
+        "rank": 75,
+        "play_count": 60
+      },
+      {
+        "year": "2021",
+        "rank": 23,
+        "play_count": 168
+      },
+      {
+        "year": "2022",
+        "rank": 14,
+        "play_count": 166
+      },
+      {
+        "year": "2023",
+        "rank": 7,
+        "play_count": 193
+      },
+      {
+        "year": "2024",
+        "rank": 48,
+        "play_count": 110
+      },
+      {
+        "year": "2025",
+        "rank": 138,
+        "play_count": 65
+      }
+    ],
+    "Foals": [
+      {
+        "year": "2022",
+        "rank": 56,
+        "play_count": 109
+      },
+      {
+        "year": "2023",
+        "rank": 19,
+        "play_count": 152
+      },
+      {
+        "year": "2024",
+        "rank": 27,
+        "play_count": 125
+      },
+      {
+        "year": "2025",
+        "rank": 16,
+        "play_count": 130
+      },
+      {
+        "year": "2026",
+        "rank": 24,
+        "play_count": 123
+      }
+    ],
+    "Iggy Pop": [
+      {
+        "year": "2021",
+        "rank": 90,
+        "play_count": 94
+      },
+      {
+        "year": "2022",
+        "rank": 64,
+        "play_count": 102
+      },
+      {
+        "year": "2023",
+        "rank": 5,
+        "play_count": 219
+      },
+      {
+        "year": "2024",
+        "rank": 14,
+        "play_count": 142
+      },
+      {
+        "year": "2025",
+        "rank": 27,
+        "play_count": 112
+      },
+      {
+        "year": "2026",
+        "rank": 65,
         "play_count": 92
       }
     ],
-    "Pablopavo i Ludziki": [
+    "Michael Kiwanuka": [
+      {
+        "year": "2020",
+        "rank": 77,
+        "play_count": 60
+      },
+      {
+        "year": "2021",
+        "rank": 11,
+        "play_count": 216
+      },
+      {
+        "year": "2022",
+        "rank": 22,
+        "play_count": 145
+      },
+      {
+        "year": "2023",
+        "rank": 36,
+        "play_count": 138
+      },
+      {
+        "year": "2024",
+        "rank": 15,
+        "play_count": 142
+      },
       {
         "year": "2025",
-        "rank": 8,
-        "play_count": 150
+        "rank": 414,
+        "play_count": 36
+      }
+    ],
+    "Miles Kane": [
+      {
+        "year": "2022",
+        "rank": 44,
+        "play_count": 121
+      },
+      {
+        "year": "2023",
+        "rank": 52,
+        "play_count": 123
+      },
+      {
+        "year": "2024",
+        "rank": 52,
+        "play_count": 106
+      },
+      {
+        "year": "2025",
+        "rank": 4,
+        "play_count": 160
+      },
+      {
+        "year": "2026",
+        "rank": 47,
+        "play_count": 104
+      }
+    ],
+    "Billie Eilish": [
+      {
+        "year": "2020",
+        "rank": 22,
+        "play_count": 86
+      },
+      {
+        "year": "2021",
+        "rank": 24,
+        "play_count": 159
+      },
+      {
+        "year": "2022",
+        "rank": 60,
+        "play_count": 107
+      },
+      {
+        "year": "2023",
+        "rank": 53,
+        "play_count": 122
+      },
+      {
+        "year": "2024",
+        "rank": 31,
+        "play_count": 123
+      },
+      {
+        "year": "2025",
+        "rank": 295,
+        "play_count": 45
+      }
+    ],
+    "Kasia Lins": [
+      {
+        "year": "2023",
+        "rank": 85,
+        "play_count": 98
+      },
+      {
+        "year": "2024",
+        "rank": 143,
+        "play_count": 70
+      },
+      {
+        "year": "2025",
+        "rank": 5,
+        "play_count": 159
+      },
+      {
+        "year": "2026",
+        "rank": 26,
+        "play_count": 121
+      }
+    ],
+    "Fisz Emade Tworzywo": [
+      {
+        "year": "2020",
+        "rank": 41,
+        "play_count": 72
+      },
+      {
+        "year": "2021",
+        "rank": 5,
+        "play_count": 252
+      },
+      {
+        "year": "2022",
+        "rank": 6,
+        "play_count": 231
+      },
+      {
+        "year": "2023",
+        "rank": 15,
+        "play_count": 169
+      },
+      {
+        "year": "2024",
+        "rank": 24,
+        "play_count": 129
+      },
+      {
+        "year": "2025",
+        "rank": 2,
+        "play_count": 183
+      },
+      {
+        "year": "2026",
+        "rank": 31,
+        "play_count": 116
+      }
+    ],
+    "John Mayer": [
+      {
+        "year": "2021",
+        "rank": 6,
+        "play_count": 252
+      },
+      {
+        "year": "2022",
+        "rank": 12,
+        "play_count": 186
+      },
+      {
+        "year": "2023",
+        "rank": 14,
+        "play_count": 172
+      },
+      {
+        "year": "2024",
+        "rank": 20,
+        "play_count": 133
+      },
+      {
+        "year": "2025",
+        "rank": 106,
+        "play_count": 73
+      },
+      {
+        "year": "2026",
+        "rank": 96,
+        "play_count": 78
+      }
+    ],
+    "Pearl Jam": [
+      {
+        "year": "2020",
+        "rank": 14,
+        "play_count": 96
+      },
+      {
+        "year": "2021",
+        "rank": 19,
+        "play_count": 183
+      },
+      {
+        "year": "2022",
+        "rank": 31,
+        "play_count": 133
+      },
+      {
+        "year": "2023",
+        "rank": 45,
+        "play_count": 127
+      },
+      {
+        "year": "2024",
+        "rank": 33,
+        "play_count": 122
+      },
+      {
+        "year": "2025",
+        "rank": 273,
+        "play_count": 47
       }
     ],
     "Nick Cave & The Bad Seeds": [
@@ -4299,136 +3869,35 @@
       },
       {
         "year": "2026",
-        "rank": 17,
-        "play_count": 127
+        "rank": 18,
+        "play_count": 129
       }
     ],
-    "Miles Kane": [
+    "Red Hot Chili Peppers": [
+      {
+        "year": "2021",
+        "rank": 27,
+        "play_count": 156
+      },
       {
         "year": "2022",
-        "rank": 44,
-        "play_count": 121
-      },
-      {
-        "year": "2023",
-        "rank": 52,
-        "play_count": 123
-      },
-      {
-        "year": "2024",
-        "rank": 52,
-        "play_count": 106
-      },
-      {
-        "year": "2025",
         "rank": 4,
-        "play_count": 160
-      },
-      {
-        "year": "2026",
-        "rank": 47,
-        "play_count": 103
-      }
-    ],
-    "Moby": [
-      {
-        "year": "2021",
-        "rank": 32,
-        "play_count": 142
-      },
-      {
-        "year": "2022",
-        "rank": 102,
-        "play_count": 88
+        "play_count": 286
       },
       {
         "year": "2023",
-        "rank": 12,
-        "play_count": 184
+        "rank": 25,
+        "play_count": 146
       },
       {
         "year": "2024",
-        "rank": 26,
-        "play_count": 126
-      },
-      {
-        "year": "2025",
-        "rank": 20,
-        "play_count": 124
-      },
-      {
-        "year": "2026",
-        "rank": 30,
-        "play_count": 116
-      }
-    ],
-    "Little Simz": [
-      {
-        "year": "2021",
-        "rank": 58,
-        "play_count": 110
-      },
-      {
-        "year": "2022",
-        "rank": 86,
-        "play_count": 93
-      },
-      {
-        "year": "2023",
-        "rank": 60,
+        "rank": 47,
         "play_count": 111
       },
       {
-        "year": "2024",
-        "rank": 66,
-        "play_count": 94
-      },
-      {
         "year": "2025",
-        "rank": 6,
-        "play_count": 157
-      },
-      {
-        "year": "2026",
-        "rank": 61,
-        "play_count": 92
-      }
-    ],
-    "David Bowie": [
-      {
-        "year": "2020",
-        "rank": 12,
-        "play_count": 98
-      },
-      {
-        "year": "2021",
-        "rank": 1,
-        "play_count": 333
-      },
-      {
-        "year": "2022",
-        "rank": 3,
-        "play_count": 292
-      },
-      {
-        "year": "2023",
-        "rank": 9,
-        "play_count": 190
-      },
-      {
-        "year": "2024",
-        "rank": 5,
-        "play_count": 183
-      },
-      {
-        "year": "2025",
-        "rank": 12,
-        "play_count": 142
-      },
-      {
-        "year": "2026",
-        "rank": 12,
-        "play_count": 148
+        "rank": 101,
+        "play_count": 75
       }
     ],
     "Prince": [
@@ -4464,8 +3933,414 @@
       },
       {
         "year": "2026",
-        "rank": 84,
-        "play_count": 82
+        "rank": 76,
+        "play_count": 86
+      }
+    ],
+    "Maanam": [
+      {
+        "year": "2020",
+        "rank": 6,
+        "play_count": 140
+      },
+      {
+        "year": "2021",
+        "rank": 12,
+        "play_count": 214
+      },
+      {
+        "year": "2022",
+        "rank": 46,
+        "play_count": 117
+      },
+      {
+        "year": "2023",
+        "rank": 33,
+        "play_count": 140
+      },
+      {
+        "year": "2024",
+        "rank": 62,
+        "play_count": 97
+      },
+      {
+        "year": "2025",
+        "rank": 49,
+        "play_count": 91
+      },
+      {
+        "year": "2026",
+        "rank": 32,
+        "play_count": 116
+      }
+    ],
+    "Sting": [
+      {
+        "year": "2020",
+        "rank": 13,
+        "play_count": 98
+      },
+      {
+        "year": "2021",
+        "rank": 3,
+        "play_count": 300
+      },
+      {
+        "year": "2022",
+        "rank": 7,
+        "play_count": 214
+      },
+      {
+        "year": "2023",
+        "rank": 86,
+        "play_count": 98
+      },
+      {
+        "year": "2024",
+        "rank": 42,
+        "play_count": 113
+      },
+      {
+        "year": "2025",
+        "rank": 36,
+        "play_count": 101
+      },
+      {
+        "year": "2026",
+        "rank": 52,
+        "play_count": 100
+      }
+    ],
+    "Metallica": [
+      {
+        "year": "2020",
+        "rank": 81,
+        "play_count": 58
+      },
+      {
+        "year": "2021",
+        "rank": 48,
+        "play_count": 124
+      },
+      {
+        "year": "2022",
+        "rank": 43,
+        "play_count": 121
+      },
+      {
+        "year": "2023",
+        "rank": 17,
+        "play_count": 156
+      },
+      {
+        "year": "2024",
+        "rank": 104,
+        "play_count": 79
+      },
+      {
+        "year": "2025",
+        "rank": 39,
+        "play_count": 100
+      },
+      {
+        "year": "2026",
+        "rank": 49,
+        "play_count": 102
+      }
+    ],
+    "Foo Fighters": [
+      {
+        "year": "2021",
+        "rank": 14,
+        "play_count": 199
+      },
+      {
+        "year": "2022",
+        "rank": 37,
+        "play_count": 128
+      },
+      {
+        "year": "2023",
+        "rank": 20,
+        "play_count": 152
+      },
+      {
+        "year": "2024",
+        "rank": 40,
+        "play_count": 115
+      },
+      {
+        "year": "2025",
+        "rank": 10,
+        "play_count": 143
+      },
+      {
+        "year": "2026",
+        "rank": 15,
+        "play_count": 137
+      }
+    ],
+    "Natalia Przybysz": [
+      {
+        "year": "2020",
+        "rank": 51,
+        "play_count": 68
+      },
+      {
+        "year": "2021",
+        "rank": 30,
+        "play_count": 146
+      },
+      {
+        "year": "2022",
+        "rank": 15,
+        "play_count": 165
+      },
+      {
+        "year": "2023",
+        "rank": 11,
+        "play_count": 187
+      },
+      {
+        "year": "2024",
+        "rank": 22,
+        "play_count": 130
+      },
+      {
+        "year": "2025",
+        "rank": 9,
+        "play_count": 146
+      },
+      {
+        "year": "2026",
+        "rank": 19,
+        "play_count": 128
+      }
+    ],
+    "The Rolling Stones": [
+      {
+        "year": "2020",
+        "rank": 4,
+        "play_count": 148
+      },
+      {
+        "year": "2021",
+        "rank": 2,
+        "play_count": 301
+      },
+      {
+        "year": "2022",
+        "rank": 2,
+        "play_count": 298
+      },
+      {
+        "year": "2023",
+        "rank": 1,
+        "play_count": 353
+      },
+      {
+        "year": "2024",
+        "rank": 1,
+        "play_count": 265
+      },
+      {
+        "year": "2025",
+        "rank": 1,
+        "play_count": 193
+      },
+      {
+        "year": "2026",
+        "rank": 1,
+        "play_count": 356
+      }
+    ],
+    "Moby": [
+      {
+        "year": "2021",
+        "rank": 32,
+        "play_count": 142
+      },
+      {
+        "year": "2022",
+        "rank": 102,
+        "play_count": 88
+      },
+      {
+        "year": "2023",
+        "rank": 12,
+        "play_count": 184
+      },
+      {
+        "year": "2024",
+        "rank": 26,
+        "play_count": 126
+      },
+      {
+        "year": "2025",
+        "rank": 20,
+        "play_count": 124
+      },
+      {
+        "year": "2026",
+        "rank": 28,
+        "play_count": 120
+      }
+    ],
+    "Elvis Presley": [
+      {
+        "year": "2020",
+        "rank": 10,
+        "play_count": 101
+      },
+      {
+        "year": "2021",
+        "rank": 65,
+        "play_count": 106
+      },
+      {
+        "year": "2022",
+        "rank": 35,
+        "play_count": 130
+      },
+      {
+        "year": "2023",
+        "rank": 93,
+        "play_count": 94
+      },
+      {
+        "year": "2024",
+        "rank": 73,
+        "play_count": 90
+      },
+      {
+        "year": "2025",
+        "rank": 93,
+        "play_count": 77
+      },
+      {
+        "year": "2026",
+        "rank": 78,
+        "play_count": 85
+      }
+    ],
+    "Little Simz": [
+      {
+        "year": "2021",
+        "rank": 58,
+        "play_count": 110
+      },
+      {
+        "year": "2022",
+        "rank": 86,
+        "play_count": 93
+      },
+      {
+        "year": "2023",
+        "rank": 60,
+        "play_count": 111
+      },
+      {
+        "year": "2024",
+        "rank": 66,
+        "play_count": 94
+      },
+      {
+        "year": "2025",
+        "rank": 6,
+        "play_count": 157
+      },
+      {
+        "year": "2026",
+        "rank": 62,
+        "play_count": 93
+      }
+    ],
+    "Pablopavo i Ludziki": [
+      {
+        "year": "2025",
+        "rank": 8,
+        "play_count": 150
+      }
+    ],
+    "Antony Szmierek": [
+      {
+        "year": "2025",
+        "rank": 32,
+        "play_count": 106
+      },
+      {
+        "year": "2026",
+        "rank": 9,
+        "play_count": 177
+      }
+    ],
+    "Queen": [
+      {
+        "year": "2020",
+        "rank": 2,
+        "play_count": 155
+      },
+      {
+        "year": "2021",
+        "rank": 22,
+        "play_count": 176
+      },
+      {
+        "year": "2022",
+        "rank": 48,
+        "play_count": 117
+      },
+      {
+        "year": "2023",
+        "rank": 49,
+        "play_count": 124
+      },
+      {
+        "year": "2024",
+        "rank": 133,
+        "play_count": 72
+      },
+      {
+        "year": "2025",
+        "rank": 31,
+        "play_count": 108
+      },
+      {
+        "year": "2026",
+        "rank": 17,
+        "play_count": 131
+      }
+    ],
+    "Krzysztof Zalewski": [
+      {
+        "year": "2020",
+        "rank": 9,
+        "play_count": 102
+      },
+      {
+        "year": "2021",
+        "rank": 56,
+        "play_count": 113
+      },
+      {
+        "year": "2022",
+        "rank": 75,
+        "play_count": 98
+      },
+      {
+        "year": "2023",
+        "rank": 131,
+        "play_count": 81
+      },
+      {
+        "year": "2024",
+        "rank": 7,
+        "play_count": 169
+      },
+      {
+        "year": "2025",
+        "rank": 346,
+        "play_count": 40
       }
     ],
     "Brodka": [
@@ -4496,8 +4371,133 @@
       },
       {
         "year": "2026",
-        "rank": 73,
+        "rank": 74,
         "play_count": 86
+      }
+    ],
+    "Daria Zawiałow": [
+      {
+        "year": "2020",
+        "rank": 8,
+        "play_count": 108
+      }
+    ],
+    "Royal Blood": [
+      {
+        "year": "2021",
+        "rank": 38,
+        "play_count": 136
+      },
+      {
+        "year": "2022",
+        "rank": 87,
+        "play_count": 93
+      },
+      {
+        "year": "2023",
+        "rank": 16,
+        "play_count": 163
+      },
+      {
+        "year": "2024",
+        "rank": 56,
+        "play_count": 103
+      },
+      {
+        "year": "2025",
+        "rank": 63,
+        "play_count": 86
+      },
+      {
+        "year": "2026",
+        "rank": 57,
+        "play_count": 97
+      }
+    ],
+    "Peter Gabriel": [
+      {
+        "year": "2021",
+        "rank": 85,
+        "play_count": 96
+      },
+      {
+        "year": "2022",
+        "rank": 206,
+        "play_count": 59
+      },
+      {
+        "year": "2023",
+        "rank": 6,
+        "play_count": 195
+      },
+      {
+        "year": "2024",
+        "rank": 54,
+        "play_count": 106
+      },
+      {
+        "year": "2025",
+        "rank": 24,
+        "play_count": 116
+      },
+      {
+        "year": "2026",
+        "rank": 2,
+        "play_count": 244
+      }
+    ],
+    "David Bowie": [
+      {
+        "year": "2020",
+        "rank": 12,
+        "play_count": 98
+      },
+      {
+        "year": "2021",
+        "rank": 1,
+        "play_count": 333
+      },
+      {
+        "year": "2022",
+        "rank": 3,
+        "play_count": 292
+      },
+      {
+        "year": "2023",
+        "rank": 9,
+        "play_count": 190
+      },
+      {
+        "year": "2024",
+        "rank": 5,
+        "play_count": 183
+      },
+      {
+        "year": "2025",
+        "rank": 12,
+        "play_count": 142
+      },
+      {
+        "year": "2026",
+        "rank": 13,
+        "play_count": 149
+      }
+    ],
+    "Fontaines D.C.": [
+      {
+        "year": "2024",
+        "rank": 18,
+        "play_count": 134
+      },
+      {
+        "year": "2025",
+        "rank": 22,
+        "play_count": 119
+      },
+      {
+        "year": "2026",
+        "rank": 7,
+        "play_count": 183
       }
     ]
   },
@@ -1158226,30 +1158226,30 @@
       "sr": 4
     },
     "2026": {
-      "en-US": 18037,
-      "en-GB": 11717,
-      "pl": 5045,
-      "en-CA": 994,
-      "en-AU": 837,
-      "fr": 746,
-      "en-IE": 630,
-      "de": 617,
-      "sv": 526,
-      "nl": 380,
-      "it": 266,
-      "no": 197,
+      "en-US": 18420,
+      "en-GB": 11972,
+      "pl": 5127,
+      "en-CA": 1012,
+      "en-AU": 855,
+      "fr": 757,
+      "en-IE": 642,
+      "de": 632,
+      "sv": 535,
+      "nl": 388,
+      "it": 275,
+      "no": 201,
       "es": 183,
-      "en-NZ": 178,
-      "pt": 156,
-      "ja": 123,
-      "uk": 71,
-      "da": 69,
-      "hi": 51,
-      "ru": 36,
+      "en-NZ": 182,
+      "pt": 164,
+      "ja": 125,
+      "uk": 73,
+      "da": 70,
+      "hi": 52,
+      "ru": 37,
       "fi": 34,
-      "el": 28,
-      "sk": 25,
-      "ms": 24,
+      "el": 29,
+      "sk": 26,
+      "ms": 26,
       "hr": 15,
       "cs": 12,
       "hu": 7,
