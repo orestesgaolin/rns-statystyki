@@ -70,8 +70,12 @@ def export_data():
     
     # Export data by year
     cursor.execute("""
-        SELECT strftime('%Y', date_play) as year, COUNT(*) as song_count
-        FROM playlists
+        SELECT strftime('%Y', p.date_play) as year, COUNT(*) as song_count,
+               COUNT(DISTINCT date(p.date_play)) as days,
+               COUNT(DISTINCT p.song_id) as unique_songs,
+               COUNT(DISTINCT s.artist) as unique_artists
+        FROM playlists p
+        JOIN songs s ON p.song_id = s.id
         GROUP BY year
         ORDER BY year
     """)
@@ -93,7 +97,7 @@ def export_data():
             WHERE strftime('%Y', p.date_play) = ?
             GROUP BY s.artist 
             ORDER BY play_count DESC 
-            LIMIT 20
+            LIMIT 100
         """, (year,))
         top_artists_by_year[year] = [dict(row) for row in cursor.fetchall()]
     
@@ -108,7 +112,7 @@ def export_data():
             WHERE strftime('%Y', p.date_play) = ?
             GROUP BY s.artist, s.title 
             ORDER BY play_count DESC 
-            LIMIT 20
+            LIMIT 100
         """, (year,))
         top_songs_by_year[year] = [dict(row) for row in cursor.fetchall()]
     
@@ -308,22 +312,6 @@ def export_data():
     for artist in artist_rank_timeline:
         artist_rank_timeline[artist].sort(key=lambda x: x['year'])
     
-    # Add language metadata
-    cursor.execute("""
-        SELECT s.artist, s.title, sm.language, json_extract(sm.genre, '$') as genres, sm.publish_date 
-        FROM songs s
-        JOIN song_metadata sm ON s.id = sm.song_id
-        WHERE sm.language IS NOT NULL
-    """)
-    song_metadata = {}
-    for row in cursor.fetchall():
-        key = f"{row['artist']} - {row['title']}"
-        song_metadata[key] = {
-            'language': row['language'],
-            'genres': json.loads(row['genres']) if row['genres'] else [],
-            'publish_date': row['publish_date']
-        }
-    
     # Get language statistics by year
     language_by_year = {}
     for year in all_years:
@@ -338,6 +326,82 @@ def export_data():
         """, (year,))
         language_by_year[year] = {row['language']: row['count'] for row in cursor.fetchall()}
     
+    # Distinct artists
+    cursor.execute("SELECT COUNT(DISTINCT artist) AS total_artists FROM songs")
+    metadata['total_artists'] = cursor.fetchone()['total_artists']
+
+    # Plays by weekday (0 = Monday) and hour, per year
+    cursor.execute("""
+        SELECT strftime('%Y', date_play) AS year,
+               (CAST(strftime('%w', date_play) AS INTEGER) + 6) % 7 AS weekday,
+               CAST(strftime('%H', date_play) AS INTEGER) AS hour,
+               COUNT(*) AS play_count
+        FROM playlists
+        GROUP BY year, weekday, hour
+    """)
+    heatmap_by_year = {}
+    for row in cursor.fetchall():
+        heatmap_by_year.setdefault(row['year'], []).append(
+            [row['weekday'], row['hour'], row['play_count']]
+        )
+
+    # Details for the most played artists: plays per year, top songs, first and last play
+    cursor.execute("""
+        SELECT s.artist, COUNT(*) AS play_count,
+               MIN(p.date_play) AS first_play, MAX(p.date_play) AS last_play,
+               COUNT(DISTINCT s.id) AS song_count
+        FROM playlists p
+        JOIN songs s ON p.song_id = s.id
+        GROUP BY s.artist
+        ORDER BY play_count DESC
+        LIMIT 500
+    """)
+    artist_details = {
+        row['artist']: {
+            'play_count': row['play_count'],
+            'first_play': row['first_play'],
+            'last_play': row['last_play'],
+            'song_count': row['song_count'],
+            'plays_by_year': {},
+            'top_songs': [],
+        }
+        for row in cursor.fetchall()
+    }
+    cursor.execute("""
+        SELECT s.artist, strftime('%Y', p.date_play) AS year, COUNT(*) AS play_count
+        FROM playlists p
+        JOIN songs s ON p.song_id = s.id
+        GROUP BY s.artist, year
+    """)
+    for row in cursor.fetchall():
+        if row['artist'] in artist_details:
+            artist_details[row['artist']]['plays_by_year'][row['year']] = row['play_count']
+    cursor.execute("""
+        WITH song_counts AS (
+            SELECT s.artist, s.title, COUNT(*) AS play_count,
+                   ROW_NUMBER() OVER (PARTITION BY s.artist ORDER BY COUNT(*) DESC, s.title) AS rn
+            FROM playlists p
+            JOIN songs s ON p.song_id = s.id
+            GROUP BY s.id
+        )
+        SELECT artist, title, play_count FROM song_counts WHERE rn <= 8
+    """)
+    for row in cursor.fetchall():
+        if row['artist'] in artist_details:
+            artist_details[row['artist']]['top_songs'].append(
+                {'title': row['title'], 'play_count': row['play_count']}
+            )
+
+    # Most recent plays
+    cursor.execute("""
+        SELECT s.artist, s.title, p.date_play, p.img
+        FROM playlists p
+        JOIN songs s ON p.song_id = s.id
+        ORDER BY p.date_play DESC
+        LIMIT 12
+    """)
+    recent_plays = [dict(row) for row in cursor.fetchall()]
+
     # Combine all data
     export_data = {
         'metadata': metadata,
@@ -350,13 +414,15 @@ def export_data():
         'new_songs_by_year': new_songs_by_year,
         'artist_rank_timeline': artist_rank_timeline,
         'years_timeline': all_years,
-        'song_metadata': song_metadata,
-        'language_by_year': language_by_year
+        'language_by_year': language_by_year,
+        'heatmap_by_year': heatmap_by_year,
+        'artist_details': artist_details,
+        'recent_plays': recent_plays,
     }
-    
+
     # Write to JSON file
     with open('website/data/statistics.json', 'w', encoding='utf-8') as f:
-        json.dump(export_data, f, ensure_ascii=False, indent=2)
+        json.dump(export_data, f, ensure_ascii=False, separators=(',', ':'))
     
     logger.info(f"Data exported to website/data/statistics.json")
     conn.close()
