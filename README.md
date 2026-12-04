@@ -161,13 +161,18 @@ python main.py --fetch --api-key your_custom_key
 
 
 
-## Statistics (as of 2026-01-01)
+
+
+
+
+
+## Statistics (as of 2026-12-04)
 
 - First play: 2020-07-10 00:02:00
-- Latest play: 2026-01-01 16:04:03
-- Total plays: 444051
-- Unique songs: 148489
-- Songs with metadata: 138341 (93.17%)
+- Latest play: 2026-11-29 01:48:27
+- Total plays: 529713
+- Unique songs: 171829
+- Songs with metadata: 138341 (80.51%)
 
 ### Language Distribution
 
@@ -210,212 +215,212 @@ python main.py --fetch --api-key your_custom_key
 | ms | 11 | 0.01% |
 | en | 3 | 0.0% |
 
-## Top 100 Artists (as of 2026-01-01)
+## Top 100 Artists (as of 2026-12-04)
 
 | Rank | Artist | Play Count |
 |------|--------|------------|
-| 1 | The Rolling Stones | 1559 |
-| 2 | The Beatles | 1275 |
-| 3 | David Bowie | 1238 |
-| 4 | The Black Keys | 1052 |
-| 5 | Fisz Emade Tworzywo | 1037 |
-| 6 | U2 | 1023 |
-| 7 | The Cure | 970 |
-| 8 | Sting | 924 |
-| 9 | Depeche Mode | 913 |
-| 10 | Lenny Kravitz | 884 |
-| 11 | John Mayer | 868 |
-| 12 | Natalia Przybysz | 842 |
-| 13 | Bruce Springsteen | 829 |
-| 14 | Red Hot Chili Peppers | 804 |
-| 15 | Maanam | 799 |
-| 16 | Jungle | 790 |
-| 17 | Foo Fighters | 778 |
-| 18 | Nick Cave & The Bad Seeds | 778 |
-| 19 | Arctic Monkeys | 762 |
-| 20 | Queen | 752 |
-| 21 | Michael Kiwanuka | 737 |
-| 22 | Moby | 716 |
-| 23 | Iggy Pop | 711 |
-| 24 | Pearl Jam | 708 |
-| 25 | Prince | 700 |
-| 26 | Black Pumas | 699 |
-| 27 | Florence + the Machine | 683 |
-| 28 | Amy Winehouse | 673 |
-| 29 | Coldplay | 670 |
-| 30 | Voo Voo | 659 |
-| 31 | Kings of Leon | 649 |
-| 32 | Billie Eilish | 643 |
-| 33 | Metallica | 638 |
-| 34 | Royal Blood | 627 |
-| 35 | Aretha Franklin | 623 |
-| 36 | Arlo Parks | 612 |
-| 37 | Chumbawamba | 611 |
-| 38 | Peter Gabriel | 606 |
-| 39 | Krzysztof Zalewski | 603 |
-| 40 | Brodka | 602 |
-| 41 | Elvis Presley | 598 |
-| 42 | Miles Kane | 594 |
-| 43 | Foals | 592 |
-| 44 | Greta Van Fleet | 588 |
-| 45 | Paolo Nutini | 588 |
-| 46 | Nirvana | 575 |
-| 47 | Stevie Wonder | 570 |
-| 48 | Little Simz | 568 |
-| 49 | Eric Clapton | 561 |
-| 50 | Kaleo | 559 |
-| 51 | Marvin Gaye | 546 |
-| 52 | PJ Harvey | 544 |
-| 53 | Norah Jones | 541 |
-| 54 | Tame Impala | 536 |
-| 55 | Johnny Cash | 530 |
-| 56 | Morcheeba | 527 |
-| 57 | Kate Bush | 526 |
-| 58 | Joy Crookes | 524 |
-| 59 | R.E.M. | 523 |
-| 60 | Björk | 522 |
-| 61 | Broken Bells | 522 |
-| 62 | Jack White | 522 |
-| 63 | Led Zeppelin | 521 |
-| 64 | Jamiroquai | 517 |
-| 65 | Massive Attack | 516 |
-| 66 | Bob Dylan | 513 |
-| 67 | Kaśka Sochacka | 513 |
-| 68 | Stereophonics | 513 |
-| 69 | Curtis Harding | 509 |
-| 70 | Organek | 505 |
-| 71 | Muse | 500 |
-| 72 | Alicia Keys | 498 |
-| 73 | Jessie Ware | 488 |
-| 74 | Fleetwood Mac | 487 |
-| 75 | Chris Stapleton | 482 |
-| 76 | Cold War Kids | 478 |
-| 77 | Hozier | 478 |
-| 78 | Dave Matthews Band | 475 |
-| 79 | Jorja Smith | 474 |
-| 80 | John Lennon | 463 |
-| 81 | The White Stripes | 463 |
-| 82 | Lana Del Rey | 452 |
-| 83 | The Record Company | 452 |
-| 84 | Elton John | 451 |
-| 85 | Rival Sons | 447 |
-| 86 | Sault | 446 |
-| 87 | Queens of the Stone Age | 445 |
-| 88 | Radiohead | 444 |
-| 89 | Gregory Porter | 442 |
-| 90 | Alabama Shakes | 441 |
-| 91 | The National | 439 |
-| 92 | Pink Floyd | 438 |
-| 93 | Faith No More | 437 |
-| 94 | The Heavy | 435 |
-| 95 | Adele | 434 |
-| 96 | Black Pistol Fire | 433 |
-| 97 | Manic Street Preachers | 431 |
-| 98 | Nina Simone | 431 |
-| 99 | Dezerter | 426 |
-| 100 | Guns N' Roses | 426 |
+| 1 | The Rolling Stones | 1914 |
+| 2 | The Beatles | 1422 |
+| 3 | David Bowie | 1387 |
+| 4 | U2 | 1186 |
+| 5 | The Black Keys | 1157 |
+| 6 | Fisz Emade Tworzywo | 1152 |
+| 7 | The Cure | 1065 |
+| 8 | Depeche Mode | 1038 |
+| 9 | Sting | 1024 |
+| 10 | Jungle | 1016 |
+| 11 | Natalia Przybysz | 970 |
+| 12 | Lenny Kravitz | 965 |
+| 13 | John Mayer | 945 |
+| 14 | Bruce Springsteen | 934 |
+| 15 | Maanam | 915 |
+| 16 | Foo Fighters | 914 |
+| 17 | Nick Cave & The Bad Seeds | 907 |
+| 18 | Queen | 883 |
+| 19 | Red Hot Chili Peppers | 860 |
+| 20 | Peter Gabriel | 850 |
+| 21 | Florence + the Machine | 849 |
+| 22 | Voo Voo | 845 |
+| 23 | Moby | 836 |
+| 24 | Arctic Monkeys | 819 |
+| 25 | Iggy Pop | 802 |
+| 26 | Arlo Parks | 792 |
+| 27 | Black Pumas | 788 |
+| 28 | Prince | 786 |
+| 29 | Michael Kiwanuka | 778 |
+| 30 | Kings of Leon | 768 |
+| 31 | Coldplay | 753 |
+| 32 | Metallica | 740 |
+| 33 | Pearl Jam | 736 |
+| 34 | Royal Blood | 724 |
+| 35 | Amy Winehouse | 717 |
+| 36 | Foals | 715 |
+| 37 | Miles Kane | 697 |
+| 38 | Billie Eilish | 694 |
+| 39 | Brodka | 688 |
+| 40 | Elvis Presley | 683 |
+| 41 | Jessie Ware | 677 |
+| 42 | Stevie Wonder | 670 |
+| 43 | Nirvana | 669 |
+| 44 | Krzysztof Zalewski | 664 |
+| 45 | Little Simz | 660 |
+| 46 | Aretha Franklin | 656 |
+| 47 | PJ Harvey | 653 |
+| 48 | Greta Van Fleet | 648 |
+| 49 | Jack White | 646 |
+| 50 | Kaleo | 643 |
+| 51 | Eric Clapton | 634 |
+| 52 | Chumbawamba | 630 |
+| 53 | Queens of the Stone Age | 629 |
+| 54 | Bob Dylan | 610 |
+| 55 | Led Zeppelin | 605 |
+| 56 | Marvin Gaye | 602 |
+| 57 | Norah Jones | 601 |
+| 58 | Johnny Cash | 599 |
+| 59 | Paolo Nutini | 599 |
+| 60 | R.E.M. | 594 |
+| 61 | Joy Crookes | 586 |
+| 62 | Tame Impala | 584 |
+| 63 | Björk | 580 |
+| 64 | Broken Bells | 580 |
+| 65 | Kate Bush | 580 |
+| 66 | Muse | 575 |
+| 67 | Cold War Kids | 574 |
+| 68 | Massive Attack | 574 |
+| 69 | Fleetwood Mac | 572 |
+| 70 | Jamiroquai | 571 |
+| 71 | Jorja Smith | 571 |
+| 72 | Morcheeba | 568 |
+| 73 | Fontaines D.C. | 566 |
+| 74 | Alicia Keys | 564 |
+| 75 | Dave Matthews Band | 559 |
+| 76 | Stereophonics | 559 |
+| 77 | Alabama Shakes | 553 |
+| 78 | The National | 553 |
+| 79 | Dezerter | 548 |
+| 80 | Hozier | 546 |
+| 81 | Organek | 546 |
+| 82 | Kaśka Sochacka | 541 |
+| 83 | Elton John | 532 |
+| 84 | Lana Del Rey | 531 |
+| 85 | Curtis Harding | 527 |
+| 86 | Guns N' Roses | 524 |
+| 87 | Chris Stapleton | 520 |
+| 88 | John Lennon | 519 |
+| 89 | Oasis | 515 |
+| 90 | Radiohead | 512 |
+| 91 | Nina Simone | 510 |
+| 92 | The Bamboos | 508 |
+| 93 | Pink Floyd | 504 |
+| 94 | Rival Sons | 503 |
+| 95 | The White Stripes | 503 |
+| 96 | The Heavy | 500 |
+| 97 | The Record Company | 495 |
+| 98 | IDLES | 493 |
+| 99 | The Strokes | 493 |
+| 100 | Black Pistol Fire | 491 |
 
-## Top 100 Songs (as of 2026-01-01)
+## Top 100 Songs (as of 2026-12-04)
 
 | Rank | Artist | Title | Play Count |
 |------|--------|-------|------------|
 | 1 | Chumbawamba | Enough Is Enough | 521 |
-| 2 | The White Stripes | Fell in Love with a Girl | 254 |
-| 3 | The Alan Parsons Project | Sirius | 204 |
-| 4 | Earth | Je mi fajn | 196 |
-| 5 | Voo Voo | Łajba | 180 |
-| 6 | Monika Borzym, Kuba Badach, Wojciech Waglewski, Zbigniew Zamachowski | Tango Nowy Świat | 172 |
-| 7 | Bruce Cockburn | The Blues Got the World... | 170 |
+| 2 | The White Stripes | Fell in Love with a Girl | 257 |
+| 3 | The Alan Parsons Project | Sirius | 252 |
+| 4 | Bruce Cockburn | The Blues Got the World... | 215 |
+| 5 | Earth | Je mi fajn | 202 |
+| 6 | Voo Voo | Łajba | 193 |
+| 7 | Monika Borzym, Kuba Badach, Wojciech Waglewski, Zbigniew Zamachowski | Tango Nowy Świat | 188 |
 | 8 | Fisz Emade Tworzywo | Spektrum barw | 170 |
 | 9 | John Mayer | Last Train Home | 164 |
-| 10 | Kaśka Sochacka | Niebo było różowe | 153 |
-| 11 | Arlo Parks | Hope | 144 |
-| 12 | Fisz Emade Tworzywo | Za Mało Czasu | 140 |
-| 13 | Tame Impala | The Less I Know the Better | 140 |
-| 14 | The Redaktors | Chodź tu | 130 |
-| 15 | Florence + the Machine | King | 125 |
-| 16 | Dezerter | Żółć | 122 |
-| 17 | Iggy Pop | Strung Out Johnny | 120 |
-| 18 | Black Pumas | Colors | 119 |
-| 19 | Iggy Pop | Morning Show | 116 |
-| 20 | The Pretenders | I Didn't Know When to Stop | 112 |
-| 21 | The Redaktors | By nie zapeszyć | 110 |
-| 22 | Rammstein | Zeit | 106 |
-| 23 | Sting | Rushing Water | 104 |
-| 24 | Broken Bells | The Ghost Inside | 101 |
-| 25 | Creedence Clearwater Revival | Green River | 101 |
-| 26 | Fleetwood Mac | Dreams | 101 |
-| 27 | Natalia Przybysz | Zew | 100 |
-| 28 | Maria Peszek | Lovesong | 99 |
-| 29 | Primal Scream | Movin' on Up | 99 |
-| 30 | Brodka | Sadza | 97 |
-| 31 | Mazzy Star | Fade Into You | 97 |
-| 32 | Rival Sons | Shooting Stars | 97 |
-| 33 | Johnny Cash | Hurt | 95 |
-| 34 | Lianne La Havas | Can't Fight | 95 |
-| 35 | The Black Keys | Wild Child | 94 |
-| 36 | Fatboy Slim | Praise You | 93 |
-| 37 | The Avalanches | Since I Left You | 92 |
-| 38 | Alabama Shakes | Don't Wanna Fight | 91 |
-| 39 | Gregory Porter | Revival | 91 |
-| 40 | Harry Styles | Watermelon Sugar | 91 |
-| 41 | Benjamin Booker | Believe | 90 |
-| 42 | The Black Keys | Go | 88 |
-| 43 | Cage The Elephant | Ain't No Rest for the Wicked | 87 |
-| 44 | Depeche Mode | Policy of Truth | 87 |
-| 45 | Otis Redding | Hard to Handle | 87 |
-| 46 | Peter Bjorn And John | Young Folks | 87 |
-| 47 | Stone Temple Pilots | Interstate Love Song | 86 |
-| 48 | The Beatles | Something | 86 |
-| 49 | The Buena Vista Social Club | Chan Chan | 86 |
-| 50 | Audioslave | Gasoline | 85 |
-| 51 | Black Sabbath | Paranoid | 85 |
-| 52 | Maanam | Lipstick on the Glass | 85 |
-| 53 | Michael Kiwanuka | Cold Little Heart | 85 |
-| 54 | Massive Attack | Unfinished Sympathy | 84 |
-| 55 | Mick Jagger | Strange Game | 84 |
-| 56 | The Redaktors | Policzę do trzech | 84 |
-| 57 | Travis | Sing | 84 |
-| 58 | Asaf Avidan | Love It Or Leave It | 83 |
-| 59 | Spin Doctors | Two Princes | 83 |
-| 60 | TOTO | Hold the Line | 83 |
-| 61 | The Beatles | Here Comes The Sun | 83 |
-| 62 | Kate Bush | Running Up That Hill (A Deal with God) | 82 |
-| 63 | Black Pistol Fire | Pick Your Poison | 81 |
-| 64 | John Lennon | Imagine | 81 |
-| 65 | Tame Impala | Lost In Yesterday | 81 |
-| 66 | Twenty One Pilots | Stressed Out | 81 |
-| 67 | Joy Crookes | When You Were Mine | 80 |
-| 68 | Krzysztof Zalewski | Ptaki | 80 |
-| 69 | Lou Reed | Walk On The Wild Side | 80 |
-| 70 | Stone Temple Pilots | Fare Thee Well | 80 |
-| 71 | The Record Company | Never Leave You | 80 |
-| 72 | Eddie Vedder | Brother the Cloud | 79 |
-| 73 | Robert Cichy | Piach i wiatr | 79 |
-| 74 | The Strokes | Brooklyn Bridge to Chorus | 79 |
-| 75 | Counting Crows | Mr. Jones | 78 |
-| 76 | Eva Cassidy | Wade In The Water | 78 |
-| 77 | Grażyna Łobaszewska | Czas nas uczy pogody | 78 |
-| 78 | Jungle | All Of The Time | 78 |
-| 79 | Temple Of The Dog | Hunger Strike | 78 |
-| 80 | America | A Horse with No Name | 77 |
-| 81 | Faith No More | Midlife Crisis | 77 |
-| 82 | Guns N' Roses | Welcome To The Jungle | 77 |
-| 83 | Hooverphonic | Summer Sun | 77 |
-| 84 | Kaleo | Break My Baby | 77 |
-| 85 | Natalia Przybysz | Oko cyklonu | 77 |
-| 86 | Polskie Znaki & Mark Lanegan | Oh Angel | 77 |
-| 87 | Jessie Ware | Remember Where You Are | 76 |
-| 88 | Sault | Why Why Why Why Why | 76 |
-| 89 | Balthazar | Halfway | 75 |
-| 90 | DJ Shadow | This Time (I'm Gonna Try It My Way) | 75 |
-| 91 | Edwyn Collins | A Girl Like You | 75 |
-| 92 | Elton John | Rocket Man (I Think It's Going To Be A Long, Long Time) | 75 |
-| 93 | Fisz Emade Tworzywo | Dwa ognie | 75 |
-| 94 | Morcheeba | Rome Wasn't Built in a Day | 75 |
-| 95 | Nirvana | The Man Who Sold The World | 75 |
-| 96 | The Rolling Stones | Miss You | 75 |
-| 97 | The Stranglers | Golden Brown | 75 |
-| 98 | Iggy Pop | James Bond | 74 |
-| 99 | Jeff Buckley | Everybody Here Wants You | 74 |
-| 100 | Kaleo | Hey Gringo | 74 |
+| 10 | Arlo Parks | Hope | 156 |
+| 11 | Kaśka Sochacka | Niebo było różowe | 153 |
+| 12 | Fisz Emade Tworzywo | Za Mało Czasu | 143 |
+| 13 | Tame Impala | The Less I Know the Better | 143 |
+| 14 | The Redaktors | Chodź tu | 142 |
+| 15 | Florence + the Machine | King | 140 |
+| 16 | Dezerter | Żółć | 133 |
+| 17 | Iggy Pop | Strung Out Johnny | 125 |
+| 18 | Black Pumas | Colors | 123 |
+| 19 | The Redaktors | By nie zapeszyć | 120 |
+| 20 | Sting | Rushing Water | 118 |
+| 21 | Iggy Pop | Morning Show | 116 |
+| 22 | The Pretenders | I Didn't Know When to Stop | 112 |
+| 23 | Johnny Cash | Hurt | 110 |
+| 24 | Mazzy Star | Fade Into You | 109 |
+| 25 | Creedence Clearwater Revival | Green River | 108 |
+| 26 | Natalia Przybysz | Zew | 108 |
+| 27 | Rammstein | Zeit | 107 |
+| 28 | Broken Bells | The Ghost Inside | 106 |
+| 29 | Fatboy Slim | Praise You | 105 |
+| 30 | Fleetwood Mac | Dreams | 105 |
+| 31 | Harry Styles | Watermelon Sugar | 103 |
+| 32 | Peter Bjorn And John | Young Folks | 102 |
+| 33 | Maria Peszek | Lovesong | 101 |
+| 34 | Primal Scream | Movin' on Up | 101 |
+| 35 | Benjamin Booker | Believe | 99 |
+| 36 | Rival Sons | Shooting Stars | 99 |
+| 37 | Brodka | Sadza | 98 |
+| 38 | TOTO | Hold the Line | 98 |
+| 39 | The Avalanches | Since I Left You | 97 |
+| 40 | The Black Keys | Wild Child | 97 |
+| 41 | Asaf Avidan | Love It Or Leave It | 96 |
+| 42 | The Buena Vista Social Club | Chan Chan | 96 |
+| 43 | John Lennon | Imagine | 95 |
+| 44 | Lianne La Havas | Can't Fight | 95 |
+| 45 | Alabama Shakes | Don't Wanna Fight | 94 |
+| 46 | Dolly Parton | Jolene | 92 |
+| 47 | Faith No More | Midlife Crisis | 92 |
+| 48 | Fleet Foxes | Can I Believe You | 92 |
+| 49 | Black Sabbath | Paranoid | 91 |
+| 50 | Counting Crows | Mr. Jones | 91 |
+| 51 | Depeche Mode | Policy of Truth | 91 |
+| 52 | Gregory Porter | Revival | 91 |
+| 53 | Bobby Gillespie & Jehnny Beth | Stones of Silence | 90 |
+| 54 | Guns N' Roses | Welcome To The Jungle | 90 |
+| 55 | Jungle | All Of The Time | 90 |
+| 56 | My Morning Jacket | Love Love Love | 90 |
+| 57 | Spin Doctors | Two Princes | 90 |
+| 58 | The Black Keys | Go | 90 |
+| 59 | The Stranglers | Golden Brown | 90 |
+| 60 | Edwyn Collins | A Girl Like You | 89 |
+| 61 | Nirvana | The Man Who Sold The World | 89 |
+| 62 | Cage The Elephant | Ain't No Rest for the Wicked | 88 |
+| 63 | David Bowie | Heroes | 88 |
+| 64 | Maanam | Lipstick on the Glass | 88 |
+| 65 | America | A Horse with No Name | 87 |
+| 66 | Dido | Here With Me | 87 |
+| 67 | Otis Redding | Hard to Handle | 87 |
+| 68 | The Redaktors | Policzę do trzech | 87 |
+| 69 | Elton John | Rocket Man (I Think It's Going To Be A Long, Long Time) | 86 |
+| 70 | Eva Cassidy | Wade In The Water | 86 |
+| 71 | Kate Bush | Running Up That Hill (A Deal with God) | 86 |
+| 72 | Stone Temple Pilots | Interstate Love Song | 86 |
+| 73 | The Beatles | Here Comes The Sun | 86 |
+| 74 | The Beatles | Something | 86 |
+| 75 | Travis | Sing | 86 |
+| 76 | Audioslave | Gasoline | 85 |
+| 77 | Massive Attack | Unfinished Sympathy | 85 |
+| 78 | Michael Kiwanuka | Cold Little Heart | 85 |
+| 79 | Mick Jagger | Strange Game | 85 |
+| 80 | The Strokes | Brooklyn Bridge to Chorus | 85 |
+| 81 | Catfish and the Bottlemen | Basically | 84 |
+| 82 | Greentea Peng | Hu Man | 84 |
+| 83 | Jill Scott | Lovely Day | 84 |
+| 84 | Stone Temple Pilots | Fare Thee Well | 84 |
+| 85 | Sublime | Doin' Time | 84 |
+| 86 | Beirut | Perth | 83 |
+| 87 | Goldfrapp | Happiness | 83 |
+| 88 | Hooverphonic | Summer Sun | 83 |
+| 89 | Tame Impala | Lost In Yesterday | 83 |
+| 90 | Artur Rojek, CatchUp, Magiera | Pusty | 82 |
+| 91 | Bibio | Old Graffiti | 82 |
+| 92 | Biffy Clyro | Black Chandelier | 82 |
+| 93 | Black Pistol Fire | Pick Your Poison | 82 |
+| 94 | Caesars | Jerk It Out | 82 |
+| 95 | Collective Soul | Precious Declaration | 82 |
+| 96 | Guts | And the Living Is Easy | 82 |
+| 97 | Kaleo | Hey Gringo | 82 |
+| 98 | Natalia Przybysz | Oko cyklonu | 82 |
+| 99 | Nirvana | Heart-Shaped Box | 82 |
+| 100 | Pablopavo i Ludziki | Prowadzimy czynności | 82 |
